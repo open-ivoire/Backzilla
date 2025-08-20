@@ -2,7 +2,7 @@ image: python:3.11
 
 pages:
   script:
-    - pip install mkdocs
+    - pip install mkdocs mkdocs-material
     - mkdocs build --strict --site-dir public
   artifacts:
     paths:
