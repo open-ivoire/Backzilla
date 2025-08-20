@@ -4,7 +4,8 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/codiaby/backup-service/shared"
+	"gitlab.com/open-ivoire/backzilla/shared"
+
 	"github.com/pkg/sftp"
 	"golang.org/x/crypto/ssh"
 )

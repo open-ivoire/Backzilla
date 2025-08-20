@@ -7,7 +7,8 @@ import (
 
 	"os"
 
-	"github.com/codiaby/backup-service/shared"
+	"gitlab.com/open-ivoire/backzilla/shared"
+
 	"github.com/robfig/cron/v3"
 	"gopkg.in/yaml.v2"
 )

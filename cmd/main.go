@@ -4,7 +4,7 @@ import (
 	"flag"
 	"log"
 
-	"github.com/codiaby/backup-service/services"
+	"gitlab.com/open-ivoire/backzilla/services"
 )
 
 func main() {

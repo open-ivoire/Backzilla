@@ -6,7 +6,7 @@ import (
 	"os"
 	"os/exec"
 
-	"github.com/codiaby/backup-service/shared"
+	"gitlab.com/open-ivoire/backzilla/shared"
 )
 
 func BackupDatabase(db shared.DatabaseConfig, backupFile string) error {

@@ -1,4 +1,4 @@
-module github.com/codiaby/backup-service
+module gitlab.com/open-ivoire/backzilla
 
 go 1.24.1
 
