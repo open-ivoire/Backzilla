@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/img/logo_transparent.jpg" alt="BackZilla" style="max-width: 400px; width: 100%;" />
+  <img src="docs/assets/logo.jpg" alt="BackZilla" style="max-width: 400px; width: 100%;" />
 </p>
 
 **Backzilla** est une application Go fun et robuste pour sauvegarder automatiquement vos bases de données (MySQL/PostgreSQL) et fichiers locaux, avec transfert SFTP, planification cron et nettoyage automatique.

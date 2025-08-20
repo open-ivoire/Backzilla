@@ -1,8 +1,4 @@
-# Backzilla
-
-<p align="center">
-  <img src="img/logo_transparent.jpg" alt="BackZilla" style="max-width: 400px; width: 100%;" />
-</p>
+![BackZilla](assets/logo.jpg)
 
 **Backzilla** est une application Go robuste pour sauvegarder automatiquement vos bases de données (MySQL/PostgreSQL) et fichiers locaux, avec transfert SFTP, planification cron et nettoyage automatique.
 
@@ -167,6 +163,6 @@ journalctl -u backzilla -f
 
 ## Liens
 
-- [Démo GitLab Pages](https://codiaby.gitlab.io/backzilla)
+- [Code Source](https://gitlab.com/open-ivoire/backzilla)
 
 ---
