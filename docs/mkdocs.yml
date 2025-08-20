@@ -1,6 +1,0 @@
-# Nom du site
-site_name: BackZilla
-
-# Menu de navigation
-nav:
-  - Home: docs/index.md

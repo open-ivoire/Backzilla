@@ -1,0 +1,47 @@
+# Nom du site
+site_name: BackZilla
+
+# Menu de navigation
+nav:
+  - Home: index.md
+
+# Theme
+theme:
+    feaures:
+      - tabs
+    name: material
+    icon:
+      logo: material/cloud
+    font:
+      text: Ubuntu
+      code: Ubuntu Mono
+    static_templates:
+      - 404.html
+
+# Extensions
+markdown_extensions:
+
+  - markdown.extensions.toc:
+      permalink: true
+
+plugins:
+  - mkdocs-material:
+      features:
+        - navigation.tabs
+        - navigation.instant
+        - navigation.indexes
+        - navigation.sections
+        - navigation.top
+        - navigation.tabs.sticky
+        - navigation.tabs.sticky.mobile
+      palette:
+        scheme: default
+      font:
+        text: Ubuntu
+        code: Ubuntu Mono
+      icon:
+        logo: material/cloud
+  - search
+  - mkdocs-git-revision-date-localized-plugin: 
+
+copyright: Copyright &copy; 2025 Cheick Oumar D
