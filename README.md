@@ -2,13 +2,13 @@
   <img src="docs/assets/logo.jpg" alt="BackZilla" style="max-width: 400px; width: 100%;" />
 </p>
 
-**Backzilla** est une application Go fun et robuste pour sauvegarder automatiquement vos bases de données (MySQL/PostgreSQL) et fichiers locaux, avec transfert SFTP, planification cron et nettoyage automatique.
+**Backzilla** est une application Go fun et robuste pour sauvegarder automatiquement vos bases de données (MySQL/PostgreSQL) et fichiers locaux, avec transfert SFTP, planification cron et nettoyage automatique. Il vous permet à travers un seul fichier, sauvegarder plusieurs bases de données MYSQL, PostgreSQL et/ou des fichiers et enfin transférez-les sur plusieurs serveurs ou en local.
 
 ---
 
 ## 🚀 Fonctionnalités
 
-- 🔄 Sauvegarde MySQL & PostgreSQL
+- 🔄 Sauvegarde plusieurs bases de données MySQL & PostgreSQL 
 - 📁 Archivage de fichiers locaux
 - ⏰ Planification via cron
 - 🧹 Nettoyage automatique des anciens fichiers
