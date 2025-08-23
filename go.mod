@@ -10,6 +10,7 @@ require (
 )
 
 require (
+	github.com/common-nighthawk/go-figure v0.0.0-20210622060536-734e95fb86be // indirect
 	github.com/kr/fs v0.1.0 // indirect
 	golang.org/x/sys v0.31.0 // indirect
 )
